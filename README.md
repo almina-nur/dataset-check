@@ -2,6 +2,13 @@
 
 A Python command-line tool that checks a CSV file against explicit column rules before it enters an analysis or model-training workflow. It reports where a row failed and why. The included example uses fictional retail orders.
 
+## Install
+
+```sh
+python -m pip install .
+dataset-check examples/orders_valid.csv --schema examples/schema.json
+```
+
 ## Run the examples
 
 Use Python 3.10 or later. The tool uses the Python standard library.
